@@ -3,7 +3,7 @@ Assignment: Checking the Running Time of Sorting Algorithms
 Student Name: Ajibose Afolabi Amos
 Matric Number: 230502010
 Department: Computer Science
-
+CSC 301
 Description:
 This program uses the list [5, 8, 16, 10, 3, 1, 4]
 to check the running time of different sorting algorithms.
